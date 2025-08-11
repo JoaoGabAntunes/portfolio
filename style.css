@@ -192,6 +192,7 @@ span{
     border-left: 3px solid var(--colorbg);
     right: -8;
     animation: cursor 0.6s infinite;
+    
 }
 
 @keyframes cursor{
@@ -201,12 +202,8 @@ span{
 }
 
 @keyframes words{
-    0%, 50%{
-        content: 'Frontend Developer';
-    }
-
-    51%, 100%{
-        content: 'web Designer';
+    0%, 100%{
+        content: 'web Developer';
     }
 
     
